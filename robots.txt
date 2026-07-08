@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Block indexing of source/asset noise
+Disallow: /uploads/
+
+Sitemap: https://institutopivote.com/sitemap.xml
